@@ -82,28 +82,6 @@ export const professionalExperiences: CareerExperienceInterface[] = [
     logo: "/career/freelancer-logo.png",
   },
   {
-    id: "global-network-smc",
-    position: "Flutter Developer (Intern)",
-    company: "Global Network SMC",
-    location: "Sukkur, Sindh, PAKISTAN",
-    startDate: new Date("2024-08-01"),
-    endDate: new Date("2024-09-01"),
-    description: [
-      "Built a Flutter mobile app integrated with Firebase and Node.js backend.",
-      "Enabled real-time data updates for multiple users with collaborative features.",
-      "Worked with a team of 3 developers to deploy MongoDB-backed feature within 2-month timeline.",
-    ],
-    achievements: [
-      "Developed a cross-platform mobile application using Flutter integrated with Firebase and Node.js backend",
-      "Implemented real-time data synchronisation features supporting 100+ concurrent users", 
-      "Collaborated with a 3-member development team using Agile methodology to deliver the project within 2-month timeline",
-      "Designed and integrated MongoDB database features, improving data retrieval speed by 40%",
-    ],
-    skills: ["Flutter", "Dart", "Firebase", "Node.js", "MongoDB", "Material Design"],
-    companyUrl: "https://globalnetworksmc.com",
-    logo: "/career/global-network-logo.png",
-  },
-  {
     id: "ai-robotics-society",
     position: "Lead/Executive",
     company: "AI and Robotics Society, Sukkur IBA University",
