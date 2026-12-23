@@ -11,6 +11,16 @@ interface Achievement {
 
 export const achievements: Achievement[] = [
   {
+    id: "publication-ids-robustness",
+    title: "Publication: Adversarial Robustness of Deep Learning-Based Intrusion Detection Systems",
+    organization: "Spectrum of Engineering Sciences, 3(11), 899-922",
+    date: "2025",
+    description: "Co-authored with M. H. A. Rai, M. Faisal and M. F. Nawazish: adversarial robustness of deep learning-based intrusion detection against AI-powered cyber attacks.",
+    type: "academic",
+    credentialUrl: "https://thesesjournal.com/index.php/1/article/view/1577",
+    icon: "📄"
+  },
+  {
     id: "top-10-graduate",
     title: "Top 10% Graduate",
     organization: "Sukkur IBA University",
@@ -95,7 +105,7 @@ export const achievements: Achievement[] = [
     id: "ai-robotics-leadership",
     title: "Lead/Executive - AI and Robotics Society",
     organization: "Sukkur IBA University",
-    date: "2022-2024",
+    date: "2020-2024",
     description: "Led technology society, organized TechFest 2023 and Sibafest 2024 attracting 500+ attendees each",
     type: "leadership",
     icon: "🤖"
@@ -118,7 +128,7 @@ export const keyStats = {
   classRank: "Top 10%",
   certifications: achievements.filter(a => a.type === "certification").length,
   awards: achievements.filter(a => a.type === "award").length,
-  yearsExperience: "2+",
+  yearsExperience: "3+",
   projectsCompleted: "15+",
   technologiesUsed: "20+"
 }; 

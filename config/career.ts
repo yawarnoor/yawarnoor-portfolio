@@ -17,18 +17,58 @@ export interface CareerExperienceInterface {
 // Professional Experience
 export const professionalExperiences: CareerExperienceInterface[] = [
   {
+    id: "entropy-x",
+    position: "Full Stack Developer",
+    company: "Entropy X",
+    location: "Dubai, UAE (Remote)",
+    startDate: new Date("2025-09-01"),
+    endDate: "Present",
+    description: [
+      "AlmaRed: AI assistant platform built with ASP.NET Core 8, MongoDB, React and Azure",
+      "AEON Wallet: e-wallet for AEON Specialized Bank, Cambodia, built with Java 21, Spring Boot 3, Angular 18, MySQL, Redis and Kafka",
+      "Served as backend lead for the AEON team, and later as project lead",
+    ],
+    achievements: [
+      "Built most of the AEON merchant backend, including transaction history, biometric authentication and PIN/OTP login",
+      "Built maker-checker approval workflows for merchant functions and documents",
+      "Built a real-time voice chat relay for AlmaRed using Azure OpenAI",
+      "Implemented role-based access control, audit logging and encryption of user data",
+      "Developed the React admin dashboard, push notifications, reminders and broadcasts for AlmaRed",
+    ],
+    skills: ["Java", "Spring Boot", "C#", "ASP.NET Core", "React", "Angular", "MongoDB", "MySQL", "Redis", "Kafka", "Azure"],
+  },
+  {
+    id: "digitenic",
+    position: "Full Stack Developer",
+    company: "Digitenic",
+    location: "Islamabad, PAKISTAN (Remote)",
+    startDate: new Date("2023-11-01"),
+    endDate: new Date("2025-08-31"),
+    description: [
+      "Built fintech and SaaS products with Spring Boot, Flutter and PostgreSQL.",
+    ],
+    achievements: [
+      "Engineered an e-wallet application with a Flutter frontend and Spring Boot backend, handling 500+ daily transactions with 99% uptime",
+      "Developed microservices for payment processing, reducing latency by 35%",
+      "Implemented fund transfers, balance updates, cash deposits, withdrawals and notifications",
+      "Automated transfer processing and balance reconciliation with cron jobs",
+      "Architected a SaaS project management system with task tracking and financial analytics",
+    ],
+    skills: ["Java", "Spring Boot", "Flutter", "PostgreSQL", "REST APIs"],
+  },
+  {
     id: "freelancer",
     position: "Full Stack Developer",
     company: "Freelancer (Fiverr | Upwork)",
     location: "Remote",
-    startDate: new Date("2023-11-01"),
-    endDate: "Present",
+    startDate: new Date("2021-09-01"),
+    endDate: new Date("2023-10-31"),
     description: [
-      "Develop and maintain full-stack web applications using modern MERN stack technologies for diverse international clients",
-      "Design custom algorithms and implement business logic solutions for complex platform requirements",
-      "Create AI-powered applications and chatbots using OpenAI APIs and machine learning technologies",
-      "Provide comprehensive Python programming education and mentorship to students across different skill levels",
-      "Build cross-platform mobile applications using Flutter with focus on performance and user experience",
+      "Developed and maintained full-stack web applications using modern MERN stack technologies for diverse international clients",
+      "Designed custom algorithms and implemented business logic solutions for complex platform requirements",
+      "Created AI-powered applications and chatbots using OpenAI APIs and machine learning technologies",
+      "Provided comprehensive Python programming education and mentorship to students across different skill levels",
+      "Built cross-platform mobile applications using Flutter with focus on performance and user experience",
     ],
     achievements: [
       "Built responsive landing pages and web applications using MERN stack, achieving 95%+ client satisfaction",
@@ -68,8 +108,8 @@ export const professionalExperiences: CareerExperienceInterface[] = [
     position: "Lead/Executive",
     company: "AI and Robotics Society, Sukkur IBA University",
     location: "Sukkur, Sindh, PAKISTAN",
-    startDate: new Date("2022-01-01"),
-    endDate: new Date("2024-06-01"),
+    startDate: new Date("2020-08-01"),
+    endDate: new Date("2024-07-31"),
     description: [
       "Led technology society with 200+ members focusing on AI, robotics, and emerging technologies.",
       "Organized major tech events including TechFest 2023 and Sibafest 2024.",
@@ -90,12 +130,23 @@ export const professionalExperiences: CareerExperienceInterface[] = [
 // Academic Background  
 export const academicExperiences: CareerExperienceInterface[] = [
   {
+    id: "education-masters",
+    position: "MS Computer Science",
+    company: "Shah Abdul Latif University",
+    location: "Khairpur, Sindh, PAKISTAN",
+    startDate: new Date("2026-07-01"),
+    endDate: "Present",
+    description: ["Currently pursuing a Master's degree in Computer Science."],
+    achievements: [],
+    skills: ["Software Engineering"],
+  },
+  {
     id: "education-bachelor",
     position: "Bachelor of Science in Computer Science",
     company: "Sukkur IBA University",
     location: "Sukkur, Sindh, PAKISTAN",
     startDate: new Date("2020-09-01"),
-    endDate: new Date("2024-06-01"),
+    endDate: new Date("2024-07-31"),
     description: [
       "Completed comprehensive Computer Science program with emphasis on software engineering.",
       "Achieved CGPA of 3.41/4.0 (85.94%), ranking in top 10% of graduating class.",

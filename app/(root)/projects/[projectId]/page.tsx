@@ -119,6 +119,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
         />
       </div>
 
+      {exp.pagesInfoArr.length > 0 && (
       <div className="mb-7 ">
         <h2 className="inline-block font-heading text-3xl leading-tight lg:text-3xl mb-5">
           Page Info
@@ -148,6 +149,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
           </div>
         ))}
       </div>
+      )}
 
       <hr className="mt-12" />
       <div className="flex justify-center py-6 lg:py-10">

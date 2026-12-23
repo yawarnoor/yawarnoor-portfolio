@@ -143,11 +143,11 @@ export default function IndexPage() {
             delay={0.4}
             className="font-heading text-base sm:text-xl md:text-xl lg:text-2xl"
           >
-            Full Stack Web and Mobile Developer
+            Full-Stack Developer | Java, .NET & React
           </AnimatedText>
           <div className="mt-4 max-w-[42rem] text-center">
             <p className="leading-normal text-muted-foreground text-sm sm:text-base">
-              Dedicated computer science student with a passion for technology and innovation. Proficient in MERN stack, Flutter, AI technologies, and automations with a proven track record in leadership through organizing large-scale tech events. I am eager to contribute my technical skills and enthusiasm to a dynamic software development team.
+              Backend-focused full-stack developer with 3 years of experience building fintech and AI products with Java, Spring Boot, C#, ASP.NET Core and React. At Entropy X I work on the AlmaRed AI assistant and on AEON Wallet, a bank e-wallet where I served as backend lead and later project lead.
             </p>
           </div>
 

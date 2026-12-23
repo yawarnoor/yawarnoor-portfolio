@@ -98,10 +98,20 @@ import {
   SiAirtable,
   SiSqlite,
   SiSupabase,
+  SiOpenjdk,
+  SiSpringboot,
+  SiDotnet,
+  SiApachekafka,
+  SiRedis,
   // SiMicroservices, // This icon doesn't exist
 } from "react-icons/si";
 
 export const Icons = {
+  java: SiOpenjdk,
+  springboot: SiSpringboot,
+  dotnet: SiDotnet,
+  kafka: SiApachekafka,
+  redis: SiRedis,
   contact: Phone,
   gitRepoIcon: BookMarked,
   gitOrgBuilding: Building,

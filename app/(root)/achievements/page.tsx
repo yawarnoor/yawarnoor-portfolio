@@ -89,6 +89,16 @@ export default function AchievementsPage() {
                   <p className="text-primary font-medium mb-1">{achievement.organization}</p>
                   <p className="text-sm text-muted-foreground mb-3">{achievement.date}</p>
                   <p className="text-muted-foreground">{achievement.description}</p>
+                  {achievement.credentialUrl && (
+                    <a
+                      href={achievement.credentialUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="mt-2 inline-block text-sm text-primary hover:underline"
+                    >
+                      Read the paper
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

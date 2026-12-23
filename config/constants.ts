@@ -1,4 +1,7 @@
 export type ValidSkills =
+  | "C#"
+  | "ASP.NET Core"
+  | "Kafka"
   | "Next.js"
   | "React"
   | "GraphQL"

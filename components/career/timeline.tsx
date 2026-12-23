@@ -232,6 +232,7 @@ const TimelineItem: React.FC<TimelineItemProps> = ({
                     </ul>
                   </div>
 
+                  {experience.achievements.length > 0 && (
                   <div className="mb-3 sm:mb-4">
                     <h4 className="font-medium mb-1 sm:mb-2 text-xs sm:text-sm">
                       Key Achievements
@@ -244,6 +245,7 @@ const TimelineItem: React.FC<TimelineItemProps> = ({
                       ))}
                     </ul>
                   </div>
+                  )}
 
                   <div className="mb-3 sm:mb-4">
                     <h4 className="font-medium mb-1 sm:mb-2 text-xs sm:text-sm">

@@ -17,6 +17,18 @@ export interface SkillCategory {
 // Programming Languages
 const programmingLanguages: skillsInterface[] = [
   {
+    name: "Java",
+    description: "Backend services for banking and fintech products, using Java 21.",
+    rating: 5,
+    icon: Icons.java,
+  },
+  {
+    name: "C#",
+    description: "APIs and background services on .NET 8.",
+    rating: 4,
+    icon: Icons.dotnet,
+  },
+  {
     name: "Python",
     description: "Advanced Python development for automation scripts, AI integration, web scraping, and data analysis.",
     rating: 5,
@@ -44,6 +56,12 @@ const programmingLanguages: skillsInterface[] = [
 
 // Frontend Development
 const frontendDevelopment: skillsInterface[] = [
+  {
+    name: "Angular",
+    description: "Fixes and enhancements to a banking admin portal.",
+    rating: 3,
+    icon: Icons.angular,
+  },
   {
     name: "React",
     description: "Expert in building interactive user interfaces using components, hooks, and modern React patterns.",
@@ -91,6 +109,18 @@ const frontendDevelopment: skillsInterface[] = [
 // Backend Development
 const backendDevelopment: skillsInterface[] = [
   {
+    name: "Spring Boot",
+    description: "REST APIs and microservices for payments, merchants and admin operations.",
+    rating: 5,
+    icon: Icons.springboot,
+  },
+  {
+    name: "ASP.NET Core",
+    description: "Web APIs, WebSockets and background jobs for an AI assistant platform.",
+    rating: 4,
+    icon: Icons.dotnet,
+  },
+  {
     name: "Node.js",
     description: "Backend development with Node.js for scalable APIs, real-time applications, and microservices.",
     rating: 5,
@@ -124,6 +154,18 @@ const backendDevelopment: skillsInterface[] = [
 
 // Databases
 const databases: skillsInterface[] = [
+  {
+    name: "MySQL",
+    description: "Relational data modelling for banking services.",
+    rating: 4,
+    icon: Icons.mysql,
+  },
+  {
+    name: "Redis",
+    description: "Session management and caching.",
+    rating: 4,
+    icon: Icons.redis,
+  },
   {
     name: "MongoDB",
     description: "NoSQL database design and optimization for high-performance applications and data storage.",
@@ -164,6 +206,12 @@ const databases: skillsInterface[] = [
 
 // Tools & Technologies
 const toolsTechnologies: skillsInterface[] = [
+  {
+    name: "Apache Kafka",
+    description: "Messaging between backend services.",
+    rating: 4,
+    icon: Icons.kafka,
+  },
   {
     name: "Git",
     description: "Version control expertise with collaborative development workflows and repository management.",
@@ -399,9 +447,13 @@ export const skillCategories: SkillCategory[] = [
 
 // Legacy exports for compatibility
 export const skills = skillCategories.flatMap(category => category.skills);
+const byName = (name: string) => skills.find((skill) => skill.name === name)!;
+
 export const featuredSkills = [
-  ...programmingLanguages.slice(0, 2),
-  ...frontendDevelopment.slice(0, 2),
-  ...backendDevelopment.slice(0, 1),
-  ...databases.slice(0, 1),
-];
+  "Java",
+  "Spring Boot",
+  "ASP.NET Core",
+  "C#",
+  "React",
+  "MongoDB",
+].map(byName);

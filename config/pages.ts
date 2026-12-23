@@ -18,7 +18,7 @@ export const pagesConfig: PagesConfig = {
     description: "Welcome to Yawar Noor's professional portfolio.",
     metadata: {
       title: "Home",
-      description: "Yawar Noor - Full Stack Web and Mobile Developer | Computer Science Graduate",
+      description: "Yawar Noor - Full-Stack Developer | Java, .NET and React",
     },
   },
   skills: {
@@ -27,7 +27,7 @@ export const pagesConfig: PagesConfig = {
     metadata: {
       title: "Technical Skills",
       description:
-        "Yawar Noor's technical expertise: MERN Stack, Flutter, Python, AI Integration, and modern web technologies.",
+        "Yawar Noor's technical expertise: Java, Spring Boot, C#, ASP.NET Core, React, Angular, databases and cloud.",
     },
   },
   projects: {
@@ -35,7 +35,7 @@ export const pagesConfig: PagesConfig = {
     description: "Innovative solutions and impactful applications that solve real-world problems.",
     metadata: {
       title: "Projects & Portfolio",
-      description: "Yawar Noor's portfolio: IoT campus management, AI voice cloning, web scraping, and mobile apps.",
+      description: "Yawar Noor's portfolio: AI assistant and e-wallet platforms, IoT campus management, AI and mobile apps.",
     },
   },
   contact: {
@@ -60,7 +60,7 @@ export const pagesConfig: PagesConfig = {
     description: "Comprehensive overview of qualifications and achievements.",
     metadata: {
       title: "Resume",
-      description: "Yawar Noor's professional resume - Computer Science Graduate with expertise in MERN stack, Flutter, and AI technologies.",
+      description: "Yawar Noor's professional resume - Full-Stack Developer with expertise in Java, .NET and React.",
     },
   },
   career: {
@@ -68,7 +68,7 @@ export const pagesConfig: PagesConfig = {
     description: "Academic excellence to professional development milestones.",
     metadata: {
       title: "Career Timeline",
-      description: "Yawar Noor's academic and professional journey from Sukkur IBA University to freelance success.",
+      description: "Yawar Noor's academic and professional journey from Sukkur IBA University to fintech and AI products.",
     },
   },
 };

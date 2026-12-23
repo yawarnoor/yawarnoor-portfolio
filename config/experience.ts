@@ -29,7 +29,58 @@ export interface ExperienceInterface {
 }
 
 export const Experiences: ExperienceInterface[] = [
-  // IN-PROGRESS PROJECTS FIRST
+  // PROFESSIONAL PRODUCTS (ENTROPY X)
+  {
+    id: "almared",
+    companyName: "AlmaRed - AI Assistant Platform",
+    type: "Professional",
+    category: ["Web Dev", "AI/ML", "Full Stack"],
+    shortDescription: "AI assistant platform with chat, health coaching and study help. I build its ASP.NET Core APIs, real-time voice relay, security features and React admin dashboard.",
+    techStack: ["ASP.NET Core", "C#", "MongoDB", "React", "Typescript", "Azure"],
+    startDate: new Date("2026-05-01"),
+    endDate: new Date("2026-12-01"),
+    companyLogoImg: "/experience/almared/logo.png",
+    descriptionDetails: {
+      paragraphs: [
+        "AlmaRed is an AI assistant platform offering general chat, health coaching and study help. I develop it at Entropy X as part of a team.",
+      ],
+      bullets: [
+        "APIs for AI chat, health coaching and study help, with WebSocket streaming and Arabic language support",
+        "Real-time voice chat relay using Azure OpenAI",
+        "Role-based access control, audit logging and encryption of user data",
+        "Push notifications, scheduled reminders and targeted broadcasts",
+        "React and TypeScript admin dashboard",
+      ],
+    },
+    pagesInfoArr: [],
+    status: "in-progress",
+  },
+  {
+    id: "aeon-wallet",
+    companyName: "AEON Wallet - Bank E-Wallet",
+    type: "Professional",
+    category: ["Backend", "Full Stack"],
+    shortDescription: "E-wallet for AEON Specialized Bank, Cambodia. I served as backend lead and later project lead, and built most of the merchant backend.",
+    techStack: ["Java", "Spring Boot", "Angular", "MySQL", "Redis", "Kafka"],
+    startDate: new Date("2025-09-01"),
+    endDate: new Date("2026-10-01"),
+    companyLogoImg: "/experience/aeon-wallet/logo.png",
+    descriptionDetails: {
+      paragraphs: [
+        "AEON Wallet is an e-wallet for consumers and merchants of AEON Specialized Bank in Cambodia, with Bakong KHQR payments. I worked on it at Entropy X, as backend lead and later as project lead.",
+      ],
+      bullets: [
+        "Built most of the merchant backend, including transaction history, biometric authentication and PIN/OTP login",
+        "Built maker-checker approval workflows for merchant functions and documents",
+        "Integrated English and Khmer payment notifications",
+        "Contributed to the consumer and admin backends",
+        "Fixed and enhanced the Angular admin portal",
+      ],
+    },
+    pagesInfoArr: [],
+  },
+
+  // IN-PROGRESS PROJECTS
   {
     id: "talentmatch",
     companyName: "TalentMatch - AI-Powered HRMS",
@@ -834,7 +885,8 @@ export const Experiences: ExperienceInterface[] = [
 
 // Featured experiences for homepage - showcasing diverse technical skills
 export const featuredExperiences: ExperienceInterface[] = [
+  Experiences.find(exp => exp.id === "almared"),
+  Experiences.find(exp => exp.id === "aeon-wallet"),
   Experiences.find(exp => exp.id === "campus-swipe"),
-  Experiences.find(exp => exp.id === "talentmatch"), 
   Experiences.find(exp => exp.id === "vocalverse-ai"),
 ].filter((exp): exp is ExperienceInterface => exp !== undefined);
